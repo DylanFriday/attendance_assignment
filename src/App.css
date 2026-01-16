@@ -1,0 +1,29 @@
+#root {
+  text-align: center;
+}
+
+.page {
+  padding: 2rem 1rem;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+}
+
+.subtitle {
+  margin: 0 0 1rem;
+}
+
+.count {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.note {
+  margin: 0;
+}
+
+.link {
+  text-decoration: underline;
+}
